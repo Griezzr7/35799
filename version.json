@@ -1,5 +1,10 @@
 {
   "version": "2.0.1",
   "download_url": "https://github.com/Griezzr7/35799/releases/download/v2.0.1/CamClient.exe",
-  "sha256": "sha256:5f991870c32753f78aaa08035064bbd0a872eb0ef9329d408c6ff3bd0bfbcf54"
+  "sha256": "f925f8ea9814ca4d65b812de5f118bee543286498b7bf17050ff6203b45a5512",
+  "changelog": [
+    "Çentikli arayüz ve temiz yazı tipi düzeni eklendi",
+    "Alternatif 1-6 modları güncellendi",
+    "Güncelleme penceresi ve yama notları eklendi"
+  ]
 }
